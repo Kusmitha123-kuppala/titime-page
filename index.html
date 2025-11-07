@@ -1,11 +1,121 @@
-const me = {
-  name: 'Kusumitha Kuppala',
-  roll: '22CS001',
-  sem: '6th Semester',
-  address: 'Hyderabad, India',
-  currentSubjects: [
-    {sn:1,code:'CS601',name:'Cloud Computing'},
-    {sn:2,code:'CS602',name:'DevOps Tools'},
-    {sn:3,code:'CS603',name:'Distributed Systems'}
-  ]
-};
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Me</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f2f2f2;
+            margin: 0;
+            padding: 0;
+        }
+        .container{
+            width: 60%;
+            background: white;
+            margin: 40px auto;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0px 0px 10px #00000030;
+        }
+        h1{
+            text-align: center;
+            color: #333;
+        }
+        .info{
+            font-size: 18px;
+            margin-top: 20px;
+        }
+        .info p span{
+            font-weight: bold;
+        }
+        img{
+            display: block;
+            margin: 20px auto;
+            border-radius: 8px;
+            width: 180px;
+            height: 200px;
+            object-fit: cover;
+        }
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td{
+            border: 1px solid #555;
+            padding: 10px;
+            text-align: center;
+        }
+        th{
+            background: #ddd;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>About Me</h1>
+
+    <!-- Insert your photo -->
+    <img src="photo.jpg" alt="My Photo">
+
+    <div class="info">
+        <p><span>Name:</span> Kusumitha Kuppala</p>
+
+        <p><span>Roll No:</span> 58 </p>
+
+        <p><span>Address:</span> Visakhapatnam </p>
+
+        <p><span>Semester:</span> 5th </p>
+
+        <p><span>About Me:</span> I am aspiring to be an Devops engineer.</p>
+    </div>
+
+    <h2>Current Semester Subjects</h2>
+    <table>
+        <tr>
+            <th>SN</th>
+            <th>Code</th>
+            <th>Subject Name</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>SUB101</td>
+            <td>Subject Name 1</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>SUB102</td>
+            <td>Subject Name 2</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>SUB103</td>
+            <td>Subject Name 3</td>
+        </tr>
+    </table>
+
+    <h2>Previous Semester Subjects</h2>
+    <table>
+        <tr>
+            <th>SN</th>
+            <th>Code</th>
+            <th>Subject Name</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>SUB201</td>
+            <td>Subject Name A</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>SUB202</td>
+            <td>Subject Name B</td>
+        </tr>
+    </table>
+
+</div>
+
+</body>
+</html>
